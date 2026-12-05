@@ -2,3 +2,6 @@
 	# path = 07_PackageManagement/01_GitSubmodule/external/json
 	# url = git@github.com:nlohmann/json.git
 # 
+[submodule "11_CppProjTemplate"]
+	path = 11_CppProjTemplate
+	url = https://github.com/richMetellus/CppProjTemplateUdemyCrs.git
